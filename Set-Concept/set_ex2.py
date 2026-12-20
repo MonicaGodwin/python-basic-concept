@@ -1,5 +1,5 @@
-set_a = {3,7,2,9,1}
-set_b = {4,6,5,8,7}
+set_a = {3,7,2,9,1,6}
+set_b = {4,6,5,8,7,9}
 
 set_c = set_a.union(set_b) # joining two set
 print(set_c)
