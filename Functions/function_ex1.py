@@ -2,6 +2,6 @@
 
 def greet(name):
     return f"Hello {name}!"
-result = greet("Monica")
+result = greet("Alice")
 
 print(result)
